@@ -1,0 +1,42 @@
+{
+  "name": "@brightdata/amazon-scraper",
+  "version": "2.0.0",
+  "description": "Production-ready Amazon scraper with worker pool, Web Unlocker API, and concurrent scraping",
+  "main": "src/index.js",
+  "bin": {
+    "amazon-scraper": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "scrape": "node src/index.js",
+    "test": "node examples/test_connection.js"
+  },
+  "keywords": [
+    "amazon",
+    "scraper",
+    "brightdata",
+    "web-scraping",
+    "web-unlocker",
+    "worker-pool",
+    "concurrent",
+    "e-commerce",
+    "product-scraper",
+    "data-extraction",
+    "production-ready"
+  ],
+  "author": "Bright Data",
+  "license": "MIT",
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ScrapeAlchemist/BrightData_Cookbook.git",
+    "directory": "Amazon_scraper"
+  }
+}
